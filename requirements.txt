@@ -1,0 +1,6 @@
+streamlit
+qiskit
+qiskit-nature
+qiskit-algorithms
+pyscf
+numpy
